@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<Head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<Title>Biography</Title>
+<link rel="icon" type="image/png" href="moth.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Geist+Pixel&display=swap" rel="stylesheet">
+
+<style>
+* {
+	box-sizing: border-box;
+}
+
+header {
+  	background-image: url("scene.jpg");
+	background-position: bottom;
+  	background-repeat: no-repeat;
+	background-color: #3a1e22;
+	background-size: 100%;
+
+  	color: #fff;
+  	padding: 72px;
+ 	text-align: center;
+	
+	h1 {
+	font-family: "Bitcount Single", Roboto, sans-serif;
+	}
+}
+
+body {
+	background-image: url("apiary.jpg");
+	background-size: cover;
+     	background-color: #738F70;
+	background-position: center;
+	background-repeat:no-repeat;
+     	background-attachment: fixed;
+	font-family: "Courier New", Roboto, sans-serif;
+	margin: 0;
+	
+	#imgbody1{
+	display: block;
+	border: 2px solid #612430;
+	margin: auto;
+	width: 70%;
+	}
+	
+	#pbody1{
+	text-align: center;
+	font-size: 18px;
+	}
+
+	#h31 {
+	font-size: 24px;
+	font-family: "Bitcount Single";
+	font-style: italic;
+	color: #91B86B;
+	filter: drop-shadow(1px 2px 1px #612430);
+	}
+
+	#p1 {
+	font-size: 16px;
+	font-style: italic;
+	display: flex;
+  	align-items: flex-end;
+	}
+	
+	#img1 {
+  	border: 4px solid #612430;
+	margin-top: 10px;
+	margin-right: 15px;
+	margin-bottom: 15px;
+	width: 32%;
+	height: auto;
+	float: left;
+	border-radius: 12px;
+	}
+
+	#img2 {
+  	border: 2px solid #fff;
+	width: 100%;
+	height: auto;
+	}
+}
+
+.funthing {
+	background: #612430;
+	box-shadow: 0px 8px 12px 0px rgba(0, 0, 0, 0.15);
+	margin: -24px -30px 12px -30px;
+
+	font-size: 14px;
+	color: #fff;
+	display: flow-root;
+
+	h2 {
+	text-align: center;
+	text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+	}
+}
+.main {
+	margin-left: 200px;
+	margin-right: 200px;
+	margin-bottom: 24px;
+	margin-top: 24px;
+	background: #FFD88C;
+	background-image: linear-gradient(to bottom, #FFD88C, #F3C68C, #ECAD7F);
+	border: 4px solid #612430;
+	border-radius: 12px;
+	padding: 12px 24px;
+	overflow: hidden;
+
+	font-size: 20px;
+	text-align: justify;
+	font-color: #612430;
+	display: flow-root;
+}
+
+.main2 {
+	display: flex;
+	gap: 8px;
+	color: #fff;
+	margin-left: 160px;
+	margin-right: 160px;
+	margin-bottom: 24px;
+	text-align: center;
+}
+
+.main2 div {
+	width: 100%;
+	padding: 12px;
+	background: #0D0531;
+	background-image: linear-gradient(to bottom, #24114E, #0D0531);
+	border: 6px outset #fff;
+	border-radius: 12px;
+	box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.15);
+}
+
+.footer {
+ 	padding: 24px;
+	text-align: center;
+	background: #91B86B;
+	font-size: 0.9rem;
+}
+
+.sidebar {
+	background-color: #612430;
+	overflow: hidden;
+	
+	p {
+	float: left;
+	font-family: "Bitcount Single", Roboto, sans-serif;
+	color: #fff;
+	margin-left: 24px;
+	}
+}
+
+.sidebar a {
+	float: right;
+	padding: 14px 16px;
+	text-align: center;
+	font-size: 22px;
+	color: #fff;
+	text-decoration: none;
+	cursor: pointer;
+	border: 1px;
+}
+
+.sidebar a:hover {
+	padding: 14px 16px;
+     	background-color: #91B86B;
+	color: black;
+}
+    
+.sidebar a.active {
+     	background-color: #FFD88C;
+	color: #612430;
+}
+
+.funthing2 {
+	background: #61243090;
+	box-shadow: 0px 8px 12px 0px rgba(0, 0, 0, 0.15);
+	margin-left: 350px;
+	margin-right: 350px;
+	margin-bottom: 24px;
+	margin-top: 24px;
+	border: 4px dotted #fff;
+
+	font-size: 24px;
+	color: #fff;
+	display: flow-root;
+
+	h2 {
+	text-align: center;
+	text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+	}
+}
+	
+</style>
+</Head>
+
+<!--- BODY ---!>
+<body>
+
+<header>
+	<h1>BIOGRAPHY & BIODATA</h1>
+</header>
+
+<!--- SIDEBAR ---!>
+<div class="sidebar">
+	<p>LY | Biography</p>
+	<a href="GALLERY.html" target="_blank">Gallery</a>
+	<a href="FAMILY.html">Family</a>
+	<a href="EDUCATION.html">Education</a>
+	<a class="active" href="BIOGRAPHY.html">Biography</a>
+	<a href="index.html">Home</a>
+</div>
+
+<!--- MAIN ---!>
+<div class="main">
+<div class="funthing">
+	<h2><b>About Me</b></h2>
+</div>
+
+	<img id="img1" src="lay.jpg"> 
+	<h3 id="h31">Hello! I'm Lay Yih.</h3>
+	<p>Welcome to my biography page! Here there will be basic information about Lay, all given with permission of course.</p>
+	<p>I'm a culinary student from Sabah who is at the moment working under my parents to garner more experience. It first started as a hobby but then grew into something I'd like to turn into a career.</p>
+	<img src="mimikyu.gif" width="20%" height="auto" style="float:right" alt="mimkyu">
+	<ul style="margin-left: 300px;">
+		<li><b>Full Name</b>		: Layleyon Yih</li>
+		<li><b>Age</b>			: 20</li>
+		<li><b>Date of Birth</b>	: 11th July 2006</li>
+		<li><b>Born in</b>		: Kota Kinabalu, Sabah</li>
+	</ul>
+</div>
+
+<div class="main">
+<div class="funthing">
+	<h2><b>Hobbies & Interests</b></h2>
+</div>
+	<img src="cook.jpg" style="margin-left: 24px; float:right; width:30%; height:auto; border:4px solid #fff;" alt="Lay in Uniform"> 
+	<p>Lay's main interests consists of <a href="GALLERY.HTML" target="_blank"><b>Baking and Photography</b></a>. These interests started from different places, baking being from Lay's interest in cooking and baking, which eventually lead to <a href="EDUCATION.HTML" target="_blank"><b>pursuing culinary arts</b></a>, meanwhile photography stemming from Lay's interest of nature since childhood.</p>
+	<p>Additionally, Lay also has a background in plant-care as an effect of growing up around plants and family-owned farms. This has lead to a consistent interest in botany in Lay's life and continues to be of interest.</p>
+	<p>Some of Lay's other hobbies consist of 3D modelling, listening to music, gaming, and watching shows.</p>
+</div>
+
+<div class="funthing2">
+	<h2><b>Favourite Things</b></h2>
+</div>
+
+<div class="main2">
+	<div>
+	<h3 id="h31" style="color:#fff">Favourite Album</h3>
+	<h2>Apiary - Gingerbee</h2>
+	<a href="https://gingerbee.bandcamp.com/track/honey-2" target="_blank"><img id="img2" src="apiary.jpg" alt="Apiary Album Cover"></a>
+	<audio controls>
+  		<source src="honey.mp3" type="audio/mpeg">
+		Your browser does not support the audio element.
+	</audio>
+	<p id="p1">"Complex with many instruments, similar to listening to orchestra. Also the lyrics are relatable."<p>
+	</div>
+
+	<div>
+	<h3 id="h31" style="color:#fff">Favourite Game</h3>
+	<h2>Oneshot</h2>
+	<img src="niko.gif" width="90%" height="auto" alt="Niko Oneshot">
+	<p id="p1">"Really good story driven puzzle game."<p>
+	</div>
+
+	<div>
+	<h3 id="h31" style="color:#fff">Favourite Movie</h3>
+	<h2>Everything Everywhere All At Once</h2>
+	<a href="https://www.imdb.com/title/tt6710474/" target="_blank"><img id="img2" src="eeao.jpg" style="width:65%; height:auto;" alt="Everything Everywhere All At Once Poster"></a>
+	<p id="p1">"Great movie with touching and relatable themes."<p>
+	</div>
+</div>
+
+<!--- FOOTER ---!>
+<div class="footer">
+	<p>Built with HTML, CSS & JAVASCRIPT</p>
+	<p>Copyright, Ikhwan Haiqal, 2026</p>
+	<script type="text/javascript">
+	document.write("Current Date is <b>"+ Date() + "</b>");
+	</script>
+</div>
+
+</body>
+</html>

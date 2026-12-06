@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<Head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<Title>Family & Friends</Title>
+<link rel="icon" type="image/png" href="kitty.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Geist+Pixel&display=swap" rel="stylesheet">
+
+<style>
+* {
+	box-sizing: border-box;
+}
+
+header {
+  	background-image: url("leaves.jpg");
+	background-position: center;
+  	background-repeat: no-repeat;
+	background-color: #3a1e22;
+	background-size: 100%;
+
+  	color: #fff;
+  	padding: 72px;
+ 	text-align: center;
+	
+	h1 {
+	font-family: "Bitcount Single", Roboto, sans-serif;
+	}
+}
+
+body {
+	background-image: url("apiary.jpg");
+	background-size: cover;
+     	background-color: #738F70;
+	background-position: center;
+	background-repeat:no-repeat;
+     	background-attachment: fixed;
+	font-family: "Courier New", Roboto, sans-serif;
+	margin: 0;
+	
+	#imgbody1{
+	display: block;
+	border: 2px solid #612430;
+	margin: auto;
+	width: 70%;
+	}
+	
+	#pbody1{
+	text-align: center;
+	font-size: 18px;
+	}
+
+	#h31 {
+	font-size: 24px;
+	font-family: "Bitcount Single";
+	font-style: italic;
+	color: #91B86B;
+	filter: drop-shadow(1px 2px 1px #612430);
+	}
+
+	#p1 {
+	font-size: 16px;
+	font-style: italic;
+	display: flex;
+  	align-items: flex-end;
+	}
+	
+	#img1 {
+  	border: 4px solid #612430;
+	margin-top: 10px;
+	margin-right: 15px;
+	margin-bottom: 15px;
+	width: 30%;
+	height: auto;
+	float: left;
+	border-radius: 12px;
+	}
+
+	#img2 {
+	margin-top: 10px;
+	margin-right: 15px;
+	margin-bottom: 15px;
+  	border: 4px solid #612430;
+	width: 30%;
+	height: auto;
+	float: left;
+	}
+
+	#img3 {
+  	border: 2px solid #fff;
+	width: auto;
+	height: 250px;
+	}
+}
+
+.funthing {
+	background: #612430;
+	box-shadow: 0px 8px 12px 0px rgba(0, 0, 0, 0.15);
+	margin: -24px -30px 12px -30px;
+
+	font-size: 14px;
+	color: #fff;
+	display: flow-root;
+
+	h2 {
+	text-align: center;
+	text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+	}
+}
+
+.funthing2 {
+	background: #61243090;
+	box-shadow: 0px 8px 12px 0px rgba(0, 0, 0, 0.15);
+	margin-left: 350px;
+	margin-right: 350px;
+	margin-bottom: 24px;
+	margin-top: 24px;
+	border: 4px dotted #fff;
+
+	font-size: 24px;
+	color: #fff;
+	display: flow-root;
+
+	h2 {
+	text-align: center;
+	text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+	}
+}
+
+.sidemenu {
+  	position: absolute;
+	top: 460px;
+	left: 8px;
+	width: 360px;
+	border: outset;
+	padding: 8px 16px;
+	background: #91B86B;
+}
+
+.floating {
+	position: relative;
+	animation: float 3s ease-in-out infinite;
+}
+
+        @keyframes float {
+	0% {
+ 		transform: translateY(0);
+            }
+
+	50% {
+		transform: translateY(-20px);
+            }
+
+	100% {
+                transform: translateY(0);
+            }
+}
+
+.main {
+	margin-left: 200px;
+	margin-right: 200px;
+	margin-bottom: 24px;
+	margin-top: 24px;
+	background: #FFD88C;
+	background-image: linear-gradient(to bottom, #FFD88C, #F3C68C, #ECAD7F);
+	border: 4px solid #612430;
+	border-radius: 12px;
+	padding: 12px 24px;
+	overflow: hidden;
+	text-align: justify;
+
+	font-size: 20px;
+	font-color: #612430;
+	display: flow-root;
+}
+
+.main2 {
+	display: flex;
+	gap: 8px;
+	color: #fff;
+	margin-left: 160px;
+	margin-right: 160px;
+	margin-bottom: 24px;
+	text-align: center;
+}
+
+.main2 div {
+	width: 100%;
+	padding: 12px;
+	background: #0D0531;
+	background-image: linear-gradient(to bottom, #24114E, #0D0531);
+	border: 6px outset #fff;
+	border-radius: 12px;
+	box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.15);
+}
+
+.footer {
+ 	padding: 24px;
+	text-align: center;
+	background: #91B86B;
+	font-size: 0.9rem;
+}
+
+.sidebar {
+	background-color: #612430;
+	overflow: hidden;
+	
+	p {
+	float: left;
+	font-family: "Bitcount Single", Roboto, sans-serif;
+	color: #fff;
+	margin-left: 24px;
+	}
+}
+
+.sidebar a {
+	float: right;
+	padding: 14px 16px;
+	text-align: center;
+	font-size: 22px;
+	color: #fff;
+	text-decoration: none;
+	cursor: pointer;
+	border: 1px;
+}
+
+.sidebar a:hover {
+	padding: 14px 16px;
+     	background-color: #91B86B;
+	color: black;
+}
+    
+.sidebar a.active {
+     	background-color: #FFD88C;
+	color: #612430;
+}
+	
+</style>
+</Head>
+
+<!--- BODY ---!>
+<body>
+<header>
+	<h1>FAMILY & FRIENDS</h1>
+</header>
+
+<!--- SIDEBAR ---!>
+<div class="sidebar">
+	<p>LY | Biography</p>
+	<a href="GALLERY.html" target="_blank">Gallery</a>
+	<a class="active" href="FAMILY.html">Family</a>
+	<a href="EDUCATION.html">Education</a>
+	<a href="BIOGRAPHY.html">Biography</a>
+	<a href="index.html">Home</a>
+</div>
+
+<!--- MAIN ---!>
+<div class="main">
+<div class="funthing">
+	<h2><b>Family</b></h2>
+</div>
+
+	<img id="img1" src="mom.jpg" alt="Lay's Mother">
+	<img id="img1" src="dad.jpg" alt="Lay's Father">
+	<p>These are Lay's parents, <b>Ratina Binti Bansar & Yih Kiang Kok</b>, both who are 51 and 57 respectively.</p>
+	<p>Currently, only Lay's mother is working, being stationed as a technician in Jabatan Air Sabah, where as Lay's father is retired and enjoys tending to their family farm and resort.</p>
+	<p>Lay is the youngest of 3 siblings.</p>
+</div>
+
+<div class="main floating" style="background:#fff;">
+<div class="funthing">
+	<h2><b>Jasper</b></h2>
+</div>
+<img id="img2" src="jasper.png" alt="jasper">
+<img id="img2" style="width:36.8%; height:auto;" src="jasperbed.jpg" alt="jasper">
+	<p>Lay has had many pets before, but the only pet currently under Lay's care is a white cat named jasper. He is 1 years old.</p>
+</div>
+
+<div class="funthing2">
+	<h2><b>Close Friends</b></h2>
+</div>
+
+<div class="main2">
+	<div style="background: #0096FF;">
+	<h3 id="h31" style="color:#fff">Jericho</h3>
+	<img id="img3" src="jericho.jpg" width="30%" height="auto" alt="jericho friend">
+	<p>This is Jericho, one of Lay's friends since secondary school. They both studying similar fields, with Jericho studying Education in Hotel Management, UiTM KK, in his first semester.</p>
+	<p>His current main interests are culinary arts and playing video games.</p>
+	</div>
+
+	<div style="background: #301934;">
+	<h3 id="h31" style="color:#fff">El (Mayrielle)</h3>
+	<img id="img3" src="el.jpg" width="35%" height="auto" alt="el friend">
+	<p>This is El, one of Lay's other close friends. She is currently studying Diploma In Electronic Engineering (Communication).</p>
+	<p>Her interests are art, video games and food. They are also distantly related.</p>
+	</div>
+
+	<div style="background: #a70000;">
+	<h3 id="h31" style="color:#fff">Ikhwan</h3>
+	<img id="img3" src="ikhwan.jpg" width="30%" height="auto" position="center" alt="ikhwan friend">
+	<p>Hello, this is me, I have known Lay since primary school.</p>
+	<img src="spinda.gif" width="70%" height="auto" position="center" alt="spinda">
+	</div>
+</div>
+
+<!--- FOOTER ---!>
+<div class="footer">
+	<p>Built with HTML, CSS & JAVASCRIPT</p>
+	<p>Copyright, Ikhwan Haiqal, 2026</p>
+	<script type="text/javascript">
+	document.write("Current Date is <b>"+ Date() + "</b>");
+	</script>
+</div>
+
+</body>
+</html>
