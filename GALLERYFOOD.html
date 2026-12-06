@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<Head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<Title>Gallery</Title>
+<link rel="icon" type="image/png" href="pictures.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Geist+Pixel&display=swap" rel="stylesheet">
+
+<style>
+* {
+	box-sizing: border-box;
+}
+
+header {
+  	background-image: url("walking.jpg");
+	background-position: center;
+  	background-repeat: no-repeat;
+	background-color: #3a1e22;
+	background-size: 100%;
+	max-width: 100%;
+
+  	color: #fff;
+  	padding: 72px;
+ 	text-align: center;
+	
+	h1 {
+	font-family: "Bitcount Single", Roboto, sans-serif;
+	}
+}
+
+body {
+	background-image: url("apiary.jpg");
+	background-size: cover;
+     	background-color: #738F70;
+	background-position: center;
+	background-repeat:no-repeat;
+     	background-attachment: fixed;
+	font-family: "Courier New", Roboto, sans-serif;
+	max-width: 100%;
+	margin: 0;
+	
+	#pbody1{
+	text-align: center;
+	font-size: 18px;
+	}	
+}
+
+.funthing {
+	background: #612430;
+	box-shadow: 0px 8px 12px 0px rgba(0, 0, 0, 0.15);
+	margin: -24px -30px 12px -30px;
+
+	font-size: 14px;
+	color: #fff;
+	display: flow-root;
+
+	h2 {
+	text-align: center;
+	text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+	}
+}
+
+.funthing2 {
+	background: #61243080;
+	box-shadow: 0px 8px 12px 0px rgba(0, 0, 0, 0.15);
+	margin-left: 350px;
+	margin-right: 350px;
+	margin-bottom: 24px;
+
+
+	font-size: 14px;
+	color: #fff;
+	display: flow-root;
+
+	h2 {
+	text-align: center;
+	text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+	}
+}
+
+.main {
+	margin-left: 200px;
+	margin-right: 200px;
+	margin-bottom: 12px;
+	margin-top: 24px;
+	background: #FFD88C;
+	background-image: linear-gradient(to bottom, #FFD88C, #F3C68C, #ECAD7F);
+	border: 4px solid #612430;
+	border-radius: 12px;
+	padding: 12px 24px;
+	overflow: hidden;
+	text-align: center;
+	max-width: 100%;
+
+	font-size: 20px;
+	font-color: #612430;
+	display: flow-root;
+}
+
+.footer {
+ 	padding: 24px;
+	text-align: center;
+	background: #91B86B;
+	font-size: 0.9rem;
+	max-width: 100%;
+}
+
+.sidebar {
+	background-color: #612430;
+	overflow: hidden;
+	
+	p {
+	float: left;
+	font-family: "Bitcount Single", Roboto, sans-serif;
+	color: #fff;
+	margin-left: 24px;
+	}
+}
+
+.sidebar a {
+	float: right;
+	padding: 14px 16px;
+	text-align: center;
+	font-size: 22px;
+	color: #fff;
+	text-decoration: none;
+	cursor: pointer;
+	border: 1px;
+}
+
+.sidebar a:hover {
+	padding: 14px 16px;
+     	background-color: #91B86B;
+	color: black;
+}
+    
+.sidebar a.active {
+     	background-color: #FFD88C;
+	color: #612430;
+}
+
+div.gallery {
+  	display: flex;
+  	flex-wrap: wrap;
+  	justify-content: flex-start;
+  	justify-content: center;
+	}
+
+div.gallery-item {
+	background-color: #fff;
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+  	margin: 8px;
+  	border: 2px outset #ccc;
+  	width: calc(25% - 20px);
+	}
+
+div.gallery-item:hover {
+  	border: 2px solid #777;
+	}
+
+div.gallery-item img {
+  	width: 100%;
+  	height: auto;
+	}
+
+div.gallery-item div.desc {
+  	padding: 15px;
+  	text-align: center;
+	}
+
+@media only screen and (max-width: 768px) {
+  	div.gallery-item {
+    	width: calc(50% - 20px);
+  	}
+}
+
+.sidebar2 {
+	background-color: #0D0531;
+	display: flex;
+	margin-inline: auto;
+	justify-content: center;
+	overflow: hidden;
+	margin-left: 450px;
+	margin-right: 450px;
+	margin-bottom: 12px;
+	border: 4px outset #fff;
+}
+
+.sidebar2 a {
+	padding: 14px 16px;
+	float: center;
+	text-align: center;
+	font-size: 22px;
+	color: #fff;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.sidebar2 a:hover {
+     	background-color: #24114E;
+	color: fff;
+
+}
+    
+.sidebar2 a.active {
+     	background-color: #fff;
+	color: #24114E;
+}
+</style>
+</Head>
+
+<!--- BODY ---!>
+<body>
+
+<header>
+	<h1>GALLERY</h1>
+</header>
+
+<!--- SIDEBAR ---!>
+<div class="sidebar">
+	<p>LY | Biography</p>
+	<a class="active" href="GALLERY.html" target="_blank">Gallery</a>
+	<a href="FAMILY.html">Family</a>
+	<a href="EDUCATION.html">Education</a>
+	<a href="BIOGRAPHY.html">Biography</a>
+	<a href="index.html">Home</a>
+</div>
+
+<!--- MAIN ---!>
+<div class="main">
+<div class="funthing">
+	<h2><b>Lay's Food</b></h2>
+</div>
+	<p>Some of Lay's Food. Very Yummy.</p>
+</div>
+
+<!--- SIDEBAR 2 ---!>
+<div class="sidebar2">
+	<p style="color: white;">&#9733;&#9734;</p>
+	<a href="GALLERY.html">FRIENDS</a>
+	<a class="active" href="GALLERYFOOD.html">FOOD</a>
+	<a href="GALLERYPHOTOS.html">PHOTOS</a>
+	<p style="color: white;">&#9734;&#9733;</p>
+</div>
+
+<!--- PICTURES ---!>
+<div class="gallery">
+
+<div class="gallery-item">
+  	<a target="_blank" href="cuteplate.jpg"><img src="cuteplate.jpg" alt="Christmas 2025 Meal For Friends"></a>
+  	<div class="desc">Christmas 2025 Meal For Friends</div>
+</div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="spaghetti.jpg"><img src="spaghetti.jpg" alt="Beef Spaghetti"></a>
+  	<div class="desc">Beef Spaghetti</div>
+</div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="SUPERYUMMY.jpg"><img src="SUPERYUMMY.jpg" alt="Yummy Dessert"></a>
+  	<div class="desc">Yummy Dessert</div>
+</div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="pastry2.jpg"><img src="pastry2.jpg" alt="Cream Pastry"></a>
+  	<div class="desc">Cream Pastry</div>
+</div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="pizza.jpg"><img src="pizza.jpg" alt="pizza"></a>
+  	<div class="desc">Pizza</div>
+</div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="christmasfood.png"><img src="christmasfood.png" alt="Christmas 2025 Meal For Friends"></a>
+  	<div class="desc">Christmas 2025 Meal For Friends</div>
+</div>
+
+</div>
+
+<!--- FOOTER ---!>
+<div class="footer">
+	<p>Built with HTML, CSS & JAVASCRIPT</p>
+	<p>Copyright, Ikhwan Haiqal, 2026</p>
+	<script type="text/javascript">
+	document.write("Current Date is <b>"+ Date() + "</b>");
+	</script>
+</div>
+
+</body>
+</html>
